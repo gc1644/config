@@ -4,7 +4,7 @@ SESSION="main"
 
 tmux kill-session -t $SESSION 2>/dev/null || true
 
-tmux new-session -d -s $SESSION -n "shell" "/bin/update.sh"
+tmux new-session -d -s $SESSION -n "shell" "/home/gleb/.local/bin/update.sh"
 
 tmux new-window -t $SESSION:2 -n "nvim"
 tmux send-keys -t $SESSION:2 "nvim" C-m
