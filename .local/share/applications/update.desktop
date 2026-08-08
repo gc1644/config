@@ -2,7 +2,7 @@
 Version=1.0
 Type=Application
 Name=Updates
-Exec=cosmic-term -e "~/.local/bin/update.sh"
+Exec=cosmic-term -e "Exec=/home/gleb/.local/bin/update.sh"
 Icon=system-software-update
 Terminal=true
 Categories=Utility;
