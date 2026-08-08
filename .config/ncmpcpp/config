@@ -1,0 +1,30 @@
+mpd_host = "localhost"
+mpd_port = "6600"
+mpd_music_dir = "/media/gary/Music"
+
+visualizer_data_source = "/tmp/mpd.fifo"
+visualizer_output_name = "Visualizer feed"
+visualizer_in_stereo = "yes"
+visualizer_type = "spectrum"
+visualizer_look = "##"
+visualizer_color = white
+
+colors_enabled = yes
+
+empty_tag_color = 245
+header_window_color = 111
+volume_color = 111
+
+state_line_color = 255
+state_flags_color = 108
+
+main_window_color = 255
+
+color1 = 111
+color2 = 176
+
+progressbar_color = 236
+progressbar_elapsed_color = 111
+
+window_border_color = 236
+active_window_border = 111

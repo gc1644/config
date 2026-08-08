@@ -1,0 +1,9 @@
+set folder="~/.mail/gmail1"
+set spoolfile="+INBOX"
+
+set realname="name"
+set from="mail@mail.com"
+
+set record="+[Gmail]/Sent Mail"
+set postponed="+[Gmail]/Drafts"
+set trash="+[Gmail]/Trash"

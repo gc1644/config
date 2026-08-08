@@ -1,0 +1,71 @@
+source ~/.config/neomutt/account.rc
+source ~/.config/neomutt/colors.rc
+
+macro index,pager <F5> "<shell-escape>mbsync gmail<enter><redraw-screen>" "Sync mail"
+
+mailboxes \
+    =INBOX \
+    ="[Gmail]/All Mail" \
+    ="[Gmail]/Sent Mail" \
+    ="[Gmail]/Drafts" \
+    ="[Gmail]/Trash" \
+    ="[Gmail]/Spam"
+
+set mbox_type=Maildir
+
+# Sidebar
+set sidebar_visible=yes
+set sidebar_width=24
+set sidebar_short_path=yes
+
+set editor="nvim"
+set menu_scroll=yes
+set markers=no
+
+set sort=threads
+set sort_aux=reverse-last-date-received
+
+set resolve=yes
+set quit=yes
+
+# Sending
+set sendmail="/usr/bin/msmtp"
+set use_from=yes
+set envelope_from=yes
+
+# Vim-style movement
+bind index j next-entry
+bind index k previous-entry
+
+bind pager j next-line
+bind pager k previous-line
+
+# Open / back
+bind index l display-message
+bind pager h exit
+
+# Search
+bind index / search
+bind pager / search
+
+bind index n search-next
+bind index N search-opposite
+bind pager n search-next
+bind pager N search-opposite
+
+# Sidebar
+bind index,pager J sidebar-next
+bind index,pager K sidebar-prev
+bind index,pager l sidebar-open
+
+# Sync mail manually
+macro index,pager <F5> "<shell-escape>mbsync gmail<enter><redraw-screen>" "Sync mail"
+
+# Check mail periodically
+set timeout=60
+set mail_check_stats=yes
+
+# html support
+
+set mailcap_path="~/.mailcap"
+auto_view text/html

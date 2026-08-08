@@ -1,0 +1,42 @@
+# -----------------------------
+# Boring theme
+# -----------------------------
+
+color normal             color252 default
+color error              color203 default
+color message            color110 default
+color markers            color67  default
+color attachment         color180 default
+color tree               color240 default
+
+color status             color254 color60
+color indicator          color234 color67
+color prompt             color110 default
+color search             color234 color180
+
+# Headers
+color hdrdefault         color252 default
+color header             color110 default "^From:"
+color header             color180 default "^Subject:"
+color header             color109 default "^Date:"
+color header             color150 default "^To:"
+color header             color203 default "^Cc:"
+
+# Quotes
+color quoted             color109 default
+color quoted1            color110 default
+color quoted2            color67  default
+color quoted3            color103 default
+
+# Sidebar
+color sidebar_new        color180 default
+color sidebar_flagged    color203 default
+color sidebar_divider    color240 default
+color sidebar_highlight  color67  default
+
+# Index
+color index              color252 default "~N"
+color index              color245 default "~O"
+color index              color203 default "~D"
+
+color progress           color254 color67
