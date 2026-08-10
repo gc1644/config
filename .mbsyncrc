@@ -1,0 +1,20 @@
+IMAPAccount gmail
+Host imap.gmail.com
+User user@gmail.com
+PassCmd "printf '%s' 'password with no spaces'"
+SSLType IMAPS
+
+IMAPStore gmail-remote
+Account gmail
+
+MaildirStore gmail-local
+SubFolders Verbatim
+Path ~/.mail/gmail1/
+Inbox ~/.mail/gmail1/INBOX
+
+Channel gmail
+Far :gmail-remote:
+Near :gmail-local:
+Patterns *
+Create Both
+SyncState *
