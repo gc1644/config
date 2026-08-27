@@ -1,3 +1,5 @@
+-- base
+
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 vim.o.number = true
@@ -7,12 +9,16 @@ vim.o.termguicolors = true
 vim.o.cursorline = true
 vim.o.signcolumn = "yes"
 
+-- plugins
+
 vim.pack.add({
   { src = "https://github.com/catppuccin/nvim", name = "catppuccin" },
   { src = "https://github.com/nvim-telescope/telescope.nvim" },
   { src = "https://github.com/nvim-lua/plenary.nvim" },
   { src = "https://github.com/nvim-telescope/telescope-fzf-native.nvim", build = "make" },
 })
+
+-- theme 
 
 require("catppuccin").setup({
   flavour = "mocha",
@@ -38,6 +44,8 @@ require("catppuccin").setup({
 
 vim.cmd.colorscheme("catppuccin")
 
+-- telescope
+
 local telescope = require("telescope")
 
 telescope.setup({
@@ -52,6 +60,8 @@ telescope.setup({
 pcall(telescope.load_extension, "fzf")
 
 local builtin = require("telescope.builtin")
+
+-- keymaps
 
 vim.keymap.set("n", "<leader>f", builtin.find_files, { desc = "Find files" })
 vim.keymap.set("n", "<leader>g", builtin.live_grep, { desc = "Grep text" })
