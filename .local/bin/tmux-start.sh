@@ -11,6 +11,7 @@ tmux send-keys -t $SESSION:2 "nvim" C-m
 
 tmux new-window -t $SESSION:3 -n "remote"
 tmux send-keys -t $SESSION:3 "ssh ubuntu" C-m
+tmux send-keys -t $SESSION:3 "neofetch" C-m
 
 tmux new-window -t $SESSION:4 -n "music"
 tmux send-keys -t $SESSION:4 "ncmpcpp" C-m
